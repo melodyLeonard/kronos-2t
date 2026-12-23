@@ -1,3 +1,5 @@
+<img src="docs/cover.svg" alt="">
+
 # kronos-2t
 
 kronos-2t is an inference engine for Llama and Qwen2 language models, written in Rust with
